@@ -1,3 +1,5 @@
+# Cybersecurity Industrial Training Diary
+
 ## Training Details
 
 - **Organization:** Techlive Solutions, Mohali
@@ -17,11 +19,11 @@
 
 Daily entries are organized into separate weekly folders.
 
-- Week 1: Days 1–5
-- Week 2: Days 6–10
-- Week 3: Days 11–15
-- Week 4: Days 16–20
-- Additional Days: Days 21–22
+- **Week 1:** Days 1–5
+- **Week 2:** Days 6–10
+- **Week 3:** Days 11–15
+- **Week 4:** Days 16–20
+- **Additional Days:** Days 21–22
 
 ## Major Project
 
@@ -29,10 +31,13 @@ Daily entries are organized into separate weekly folders.
 
 A web-based cybersecurity project developed using Python, Flask and MySQL.
 
+The project includes user registration, password hashing, multi-step authentication, IP address classification, phishing awareness simulation, malware scanning simulation and security event logging.
+
 ## Learning Outcomes
 
 - Understanding networking and cybersecurity fundamentals.
 - Practical exposure to Linux and Python.
-- Learning network security tools.
+- Learning network security tools such as Nmap and Wireshark.
 - Understanding web application security.
 - Working with MySQL databases and authentication.
+- Developing and reviewing a cybersecurity-based project.
