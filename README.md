@@ -19,11 +19,11 @@
 
 Daily entries are organized into separate weekly folders.
 
-- **Week 1:** Days 1–5
-- **Week 2:** Days 6–10
-- **Week 3:** Days 11–15
-- **Week 4:** Days 16–20
-- **Week 5:** Days 21–22
+- [Week 1: Days 1–5](Week-1/)
+- [Week 2: Days 6–10](Week-2/)
+- [Week 3: Days 11–15](Week-3/)
+- [Week 4: Days 16–20](Week-4/)
+- [Week 5: Days 21–22](Week-5/)
 
 ## Major Project
 
