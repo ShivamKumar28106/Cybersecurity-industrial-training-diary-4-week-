@@ -1,4 +1,38 @@
-# 4-Week Cybersecurity Industrial Training Diary
+## Training Details
 
-## Overview
-Daily log of hands-on labs, tools, protocols, and security notes during my 4-week industrial training.
+- **Organization:** Techlive Solutions, Mohali
+- **Course:** Training-II (TRCS102)
+- **Duration:** 22 June 2026 – 21 July 2026
+- **Domain:** Cybersecurity
+
+## Weekly Topics
+
+- **Week 1:** Networking, Linux and Python Fundamentals
+- **Week 2:** Python Functions, Nmap, Wireshark and Web Security
+- **Week 3:** Python Sockets, Hashing and Penetration Testing
+- **Week 4:** SQL, MySQL and Secure Shield Project
+- **Additional Days:** Project Verification and Documentation
+
+## Daily Training Diary
+
+Daily entries are organized into separate weekly folders.
+
+- Week 1: Days 1–5
+- Week 2: Days 6–10
+- Week 3: Days 11–15
+- Week 4: Days 16–20
+- Additional Days: Days 21–22
+
+## Major Project
+
+**Secure Shield – Multi-Layer Authentication and Cybersecurity Awareness System**
+
+A web-based cybersecurity project developed using Python, Flask and MySQL.
+
+## Learning Outcomes
+
+- Understanding networking and cybersecurity fundamentals.
+- Practical exposure to Linux and Python.
+- Learning network security tools.
+- Understanding web application security.
+- Working with MySQL databases and authentication.
