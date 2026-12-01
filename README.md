@@ -13,7 +13,7 @@
 - **Week 2:** Python Functions, Nmap, Wireshark and Web Security
 - **Week 3:** Python Sockets, Hashing and Penetration Testing
 - **Week 4:** SQL, MySQL and Secure Shield Project
-- **Additional Days:** Project Verification and Documentation
+- **Week 5:** Project Verification and Documentation
 
 ## Daily Training Diary
 
@@ -23,7 +23,7 @@ Daily entries are organized into separate weekly folders.
 - **Week 2:** Days 6–10
 - **Week 3:** Days 11–15
 - **Week 4:** Days 16–20
-- **Additional Days:** Days 21–22
+- **Week 5:** Days 21–22
 
 ## Major Project
 
